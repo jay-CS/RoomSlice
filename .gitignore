@@ -1,0 +1,20 @@
+# Environment variables and secrets
+.env
+.env.local
+.env.*.local
+*.secret
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Local configuration
+**/application-local.properties
+
