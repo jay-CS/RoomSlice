@@ -1,6 +1,6 @@
 # RoomSlice
 
-A household task and payment management application with a React Native mobile frontend and Spring Boot backend.
+A household task and payment management application with a React Native mobile frontend, Spring Boot backend, and Postgre DB in Supabase. Integrated with JWT, Stripe, with OAuth coming on the way.
 
 ## 🚀 Quick Start
 
